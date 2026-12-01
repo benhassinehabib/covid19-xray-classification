@@ -1,0 +1,258 @@
+path,true,predicted,prob_COVID-19,prob_Normal,prob_Viral Pneumonia
+data/raw/COVID_IEEE/covid/covid1900578.png,COVID-19,COVID-19,0.9712,0.0017,0.0271
+data/raw/COVID_IEEE/covid/covid1900420.png,COVID-19,COVID-19,0.9966,0.0026,0.0008
+data/raw/COVID_IEEE/normal/IM-0449-0001.jpeg,Normal,Normal,0.0003,0.7243,0.2754
+data/raw/COVID_IEEE/covid/covid1900394.png,COVID-19,COVID-19,0.9998,0.0002,0.0
+data/raw/COVID_IEEE/covid/covid1900416.png,COVID-19,COVID-19,0.9995,0.0003,0.0003
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0485-0001.jpeg,Normal,Normal,0.0003,0.9557,0.044
+data/raw/COVID_IEEE/virus/person1428_virus_2442.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.0026,0.9971
+data/raw/COVID_IEEE/normal/IM-0030-0001.jpeg,Normal,Viral Pneumonia,0.0027,0.4769,0.5204
+data/raw/COVID_IEEE/normal/IM-0025-0001.jpeg,Normal,Normal,0.0148,0.9576,0.0276
+data/raw/COVID_IEEE/virus/person1324_virus_2284.jpeg,Viral Pneumonia,Viral Pneumonia,0.0005,0.0466,0.9528
+data/raw/COVID_IEEE/virus/person615_virus_1184.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9997
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0580-0001.jpeg,Normal,Normal,1e-04,0.9989,0.001
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0945-0001.jpeg,Normal,Normal,1e-04,0.8703,0.1296
+data/raw/COVID_IEEE/normal/IM-0467-0001-0001.jpeg,Normal,Normal,0.0,0.996,0.004
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0908-0001.jpeg,Normal,Normal,0.0002,0.9403,0.0595
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0894-0001.jpeg,Normal,Normal,0.0,0.997,0.0029
+data/raw/COVID_IEEE/normal/IM-0439-0001-0002.jpeg,Normal,Normal,0.0003,0.9869,0.0128
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0777-0001.jpeg,Normal,Normal,0.0,0.9931,0.0069
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0609-0001.jpeg,Normal,Normal,0.0005,0.9984,0.0011
+data/raw/COVID_IEEE/covid/7C69C012-7479-493F-8722-ABC29C60A2DD.jpeg,COVID-19,COVID-19,0.9997,0.0003,1e-04
+data/raw/COVID_IEEE/normal/IM-0013-0001.jpeg,Normal,Normal,0.0046,0.9911,0.0042
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0826-0001.jpeg,Normal,Normal,0.0003,0.8436,0.1561
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0493-0001.jpeg,Normal,Normal,0.0,0.9944,0.0056
+data/raw/COVID_IEEE/virus/person938_virus_1600.jpeg,Viral Pneumonia,Viral Pneumonia,0.0069,0.0044,0.9887
+data/raw/COVID_IEEE/normal/IM-0503-0001.jpeg,Normal,Normal,0.0004,0.8589,0.1407
+data/raw/COVID_IEEE/covid/1312A392-67A3-4EBF-9319-810CF6DA5EF6.jpeg,COVID-19,COVID-19,0.9815,0.0174,0.0011
+data/raw/COVID_IEEE/virus/person616_virus_1186.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0025,0.9975
+data/raw/COVID_IEEE/normal/IM-0264-0001.jpeg,Normal,Viral Pneumonia,0.0,0.4809,0.5191
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0900-0001.jpeg,Normal,Normal,1e-04,0.9681,0.0318
+data/raw/COVID_IEEE/virus/person503_virus_1013.jpeg,Viral Pneumonia,Viral Pneumonia,0.0006,0.0036,0.9959
+data/raw/COVID_IEEE/normal/IM-0206-0001.jpeg,Normal,Normal,0.0004,0.9844,0.0152
+data/raw/COVID_IEEE/virus/person57_virus_113.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9997
+data/raw/COVID_IEEE/virus/person1286_virus_2209.jpeg,Viral Pneumonia,Viral Pneumonia,0.0005,0.1228,0.8767
+data/raw/COVID_IEEE/normal/IM-0019-0001.jpeg,Normal,Normal,0.0009,0.9888,0.0103
+data/raw/COVID_IEEE/virus/person1661_virus_2872.jpeg,Viral Pneumonia,Viral Pneumonia,0.0018,0.003,0.9952
+data/raw/COVID_IEEE/virus/person1376_virus_2367.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0005,0.9994
+data/raw/COVID_IEEE/normal/IM-0489-0001.jpeg,Normal,Normal,0.0034,0.9369,0.0596
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0903-0001.jpeg,Normal,Normal,1e-04,0.9878,0.0121
+data/raw/COVID_IEEE/virus/person433_virus_882.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0055,0.9945
+data/raw/COVID_IEEE/covid/covid1900582.png,COVID-19,COVID-19,0.9881,0.0005,0.0113
+data/raw/COVID_IEEE/virus/person1292_virus_2218.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,1e-04,0.9999
+data/raw/COVID_IEEE/virus/person682_virus_1273.jpeg,Viral Pneumonia,Viral Pneumonia,0.0004,0.0078,0.9917
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0907-0001.jpeg,Normal,Normal,0.0,0.998,0.0019
+data/raw/COVID_IEEE/virus/person1259_virus_2139.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0016,0.9984
+data/raw/COVID_IEEE/virus/person1418_virus_2429.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0,1.0
+data/raw/COVID_IEEE/covid/covid1900221.png,COVID-19,Viral Pneumonia,0.015,1e-04,0.9848
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0416-0001-0002.jpeg,Normal,Normal,0.0003,0.9688,0.031
+data/raw/COVID_IEEE/virus/person447_virus_921.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0305,0.9694
+data/raw/COVID_IEEE/covid/case44_Xray_2.jpeg,COVID-19,COVID-19,0.9779,0.0017,0.0204
+data/raw/COVID_IEEE/virus/person1223_virus_2073.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.0035,0.9963
+data/raw/COVID_IEEE/covid/covid1900349.png,COVID-19,COVID-19,0.9966,0.0026,0.0008
+data/raw/COVID_IEEE/virus/person38_virus_83.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0027,0.9972
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0650-0001.jpeg,Normal,Normal,0.002,0.9876,0.0105
+data/raw/COVID_IEEE/virus/person1242_virus_2109.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0016,0.9984
+data/raw/COVID_IEEE/virus/person348_virus_723.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0002,0.9998
+data/raw/COVID_IEEE/covid/case41_Xray_1.jpeg,COVID-19,COVID-19,0.9994,0.0003,0.0003
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0571-0001.jpeg,Normal,Normal,0.0002,0.9736,0.0262
+data/raw/COVID_IEEE/covid/case42_Xray_1.jpeg,COVID-19,COVID-19,0.6978,0.0959,0.2063
+data/raw/COVID_IEEE/virus/person671_virus_1260.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.0071,0.9928
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0749-0001.jpeg,Normal,Normal,0.0018,0.9233,0.0749
+data/raw/COVID_IEEE/virus/person947_virus_1618.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9996
+data/raw/COVID_IEEE/normal/IM-0514-0001.jpeg,Normal,Normal,0.0,0.9621,0.0378
+data/raw/COVID_IEEE/virus/person42_virus_89.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0018,0.9982
+data/raw/COVID_IEEE/normal/IM-0404-0001.jpeg,Normal,Normal,0.0004,0.9968,0.0028
+data/raw/COVID_IEEE/virus/person410_virus_821.jpeg,Viral Pneumonia,Viral Pneumonia,0.0053,0.0025,0.9922
+data/raw/COVID_IEEE/normal/IM-0517-0001.jpeg,Normal,Normal,0.0028,0.9969,0.0004
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0518-0001.jpeg,Normal,Normal,0.0013,0.9714,0.0272
+data/raw/COVID_IEEE/normal/IM-0364-0001.jpeg,Normal,Normal,0.0002,0.8496,0.1502
+data/raw/COVID_IEEE/covid/covid1900475.png,COVID-19,COVID-19,0.5545,0.4152,0.0303
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0626-0001.jpeg,Normal,Normal,1e-04,0.9813,0.0185
+data/raw/COVID_IEEE/covid/covid1900155.png,COVID-19,COVID-19,0.9992,0.0004,0.0004
+data/raw/COVID_IEEE/virus/person940_virus_1605.jpeg,Viral Pneumonia,Viral Pneumonia,0.0009,0.0029,0.9963
+data/raw/COVID_IEEE/covid/covid1900601.png,COVID-19,COVID-19,0.9999,0.0,1e-04
+data/raw/COVID_IEEE/virus/person1200_virus_2042.jpeg,Viral Pneumonia,Viral Pneumonia,0.0008,0.0014,0.9978
+data/raw/COVID_IEEE/virus/person574_virus_1118.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0009,0.9991
+data/raw/COVID_IEEE/normal/IM-0177-0001.jpeg,Normal,Normal,0.0002,0.9882,0.0117
+data/raw/COVID_IEEE/virus/person1270_virus_2163.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,1e-04,0.9999
+data/raw/COVID_IEEE/covid/covid1900229.png,COVID-19,Viral Pneumonia,0.4292,0.0467,0.5241
+data/raw/COVID_IEEE/covid/covid1900170.png,COVID-19,COVID-19,0.9978,0.0019,0.0004
+data/raw/COVID_IEEE/virus/person34_virus_76.jpeg,Viral Pneumonia,Normal,0.0137,0.5569,0.4294
+data/raw/COVID_IEEE/normal/IM-0505-0001.jpeg,Normal,Normal,1e-04,0.9962,0.0037
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0936-0001.jpeg,Normal,Normal,1e-04,0.9923,0.0077
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0603-0001.jpeg,Normal,Normal,0.0013,0.9431,0.0556
+data/raw/COVID_IEEE/virus/person418_virus_852.jpeg,Viral Pneumonia,Normal,0.0002,0.8571,0.1428
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0620-0001.jpeg,Normal,Normal,0.0003,0.9914,0.0083
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0555-0001.jpeg,Normal,Normal,0.0021,0.9447,0.0532
+data/raw/COVID_IEEE/covid/case48_Xray_4.jpeg,COVID-19,Viral Pneumonia,0.0053,0.4615,0.5333
+data/raw/COVID_IEEE/covid/covid1900402.png,COVID-19,COVID-19,0.8591,0.0766,0.0644
+data/raw/COVID_IEEE/covid/9fdd3c3032296fd04d2cad5d9070d4_jumbo.jpeg,COVID-19,COVID-19,0.9991,0.0006,0.0003
+data/raw/COVID_IEEE/virus/person346_virus_708.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0007,0.9993
+data/raw/COVID_IEEE/virus/person1306_virus_2249.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9997
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0651-0001.jpeg,Normal,Normal,0.165,0.6956,0.1394
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0455-0001.jpeg,Normal,Normal,0.0,0.9981,0.0018
+data/raw/COVID_IEEE/virus/person442_virus_898.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0013,0.9986
+data/raw/COVID_IEEE/virus/person344_virus_705.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0067,0.9932
+data/raw/COVID_IEEE/normal/IM-0386-0001.jpeg,Normal,Normal,0.0009,0.9761,0.0231
+data/raw/COVID_IEEE/normal/IM-0501-0001-0002.jpeg,Normal,Normal,0.0004,0.9312,0.0684
+data/raw/COVID_IEEE/normal/IM-0351-0001.jpeg,Normal,Normal,0.0,0.9983,0.0017
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0867-0001.jpeg,Normal,Viral Pneumonia,1e-04,0.1993,0.8006
+data/raw/COVID_IEEE/virus/person380_virus_763.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0002,0.9998
+data/raw/COVID_IEEE/virus/person1319_virus_2276.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0005,0.9995
+data/raw/COVID_IEEE/normal/IM-0251-0001.jpeg,Normal,Normal,1e-04,0.978,0.0219
+data/raw/COVID_IEEE/covid/covid1900611.png,COVID-19,COVID-19,0.9986,0.0011,0.0003
+data/raw/COVID_IEEE/covid/covid1900381.png,COVID-19,COVID-19,0.9998,1e-04,1e-04
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0686-0001.jpeg,Normal,Normal,1e-04,0.9725,0.0275
+data/raw/COVID_IEEE/covid/covid-19-pneumonia-20-pa-on-admission.jpg,COVID-19,COVID-19,0.9421,0.0549,0.003
+data/raw/COVID_IEEE/covid/CASE57_XRAY_1.jpeg,COVID-19,COVID-19,0.999,1e-04,0.0009
+data/raw/COVID_IEEE/normal/IM-0506-0001.jpeg,Normal,Normal,1e-04,0.9862,0.0136
+data/raw/COVID_IEEE/virus/person1362_virus_2345.jpeg,Viral Pneumonia,Viral Pneumonia,0.0165,0.1811,0.8025
+data/raw/COVID_IEEE/virus/person445_virus_916.jpeg,Viral Pneumonia,Viral Pneumonia,0.0129,0.0146,0.9725
+data/raw/COVID_IEEE/covid/lancet-case2b.jpg,COVID-19,Viral Pneumonia,0.0161,1e-04,0.9838
+data/raw/COVID_IEEE/covid/covid-19-pneumonia-14-PA.png,COVID-19,COVID-19,0.9985,0.0005,0.001
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0500-0001.jpeg,Normal,Normal,1e-04,0.6705,0.3294
+data/raw/COVID_IEEE/virus/person377_virus_760.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0008,0.9992
+data/raw/COVID_IEEE/virus/person1324_virus_2285.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0005,0.9995
+data/raw/COVID_IEEE/virus/person111_virus_210.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0271,0.9728
+data/raw/COVID_IEEE/virus/person1300_virus_2240.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0266,0.9734
+data/raw/COVID_IEEE/covid/85E52EB3-56E9-4D67-82DA-DEA247C82886.jpeg,COVID-19,COVID-19,0.9937,1e-04,0.0062
+data/raw/COVID_IEEE/virus/person1206_virus_2051.jpeg,Viral Pneumonia,Viral Pneumonia,0.0018,0.0182,0.98
+data/raw/COVID_IEEE/virus/person738_virus_1360.jpeg,Viral Pneumonia,Normal,0.001,0.983,0.016
+data/raw/COVID_IEEE/covid/yxppt-2020-02-19_00-51-27_287214-day8.jpg,COVID-19,COVID-19,0.9899,0.0003,0.0098
+data/raw/COVID_IEEE/covid/covid1900339.png,COVID-19,COVID-19,0.9963,0.002,0.0017
+data/raw/COVID_IEEE/virus/person443_virus_908.jpeg,Viral Pneumonia,Viral Pneumonia,0.0047,0.0071,0.9882
+data/raw/COVID_IEEE/covid/covid190066.png,COVID-19,COVID-19,0.9486,0.0412,0.0102
+data/raw/COVID_IEEE/covid/covid1900612.png,COVID-19,COVID-19,0.9998,0.0002,0.0
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0600-0001.jpeg,Normal,Normal,0.0099,0.6762,0.3139
+data/raw/COVID_IEEE/normal/IM-0493-0001.jpeg,Normal,Normal,0.0004,0.9984,0.0012
+data/raw/COVID_IEEE/virus/person55_virus_110.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0014,0.9986
+data/raw/COVID_IEEE/covid/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4b.png,COVID-19,COVID-19,1.0,0.0,0.0
+data/raw/COVID_IEEE/covid/covid1900106.png,COVID-19,COVID-19,0.9972,0.0005,0.0024
+data/raw/COVID_IEEE/virus/person1309_virus_2254.jpeg,Viral Pneumonia,Viral Pneumonia,0.0005,0.0654,0.9341
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0961-0001.jpeg,Normal,Normal,0.0,0.9969,0.003
+data/raw/COVID_IEEE/normal/IM-0128-0001.jpeg,Normal,Normal,0.0003,0.708,0.2917
+data/raw/COVID_IEEE/covid/case50_Xray_1.png,COVID-19,COVID-19,0.9978,0.002,0.0002
+data/raw/COVID_IEEE/virus/person1347_virus_2323.jpeg,Viral Pneumonia,Viral Pneumonia,0.0003,0.0022,0.9975
+data/raw/COVID_IEEE/normal/IM-0050-0001.jpeg,Normal,Normal,0.0296,0.9412,0.0292
+data/raw/COVID_IEEE/covid/7-fatal-covid19.jpg,COVID-19,COVID-19,0.9999,0.0,1e-04
+data/raw/COVID_IEEE/normal/IM-0046-0001.jpeg,Normal,Normal,0.0053,0.9732,0.0215
+data/raw/COVID_IEEE/virus/person1234_virus_2093.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0006,0.9994
+data/raw/COVID_IEEE/covid/covid1900163.png,COVID-19,COVID-19,0.9469,0.0034,0.0497
+data/raw/COVID_IEEE/virus/person491_virus_997.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0011,0.9989
+data/raw/COVID_IEEE/normal/IM-0101-0001.jpeg,Normal,Normal,1e-04,0.9566,0.0433
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0408-0001.jpeg,Normal,Normal,0.0002,0.9854,0.0144
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0695-0001.jpeg,Normal,Normal,0.0009,0.9436,0.0555
+data/raw/COVID_IEEE/virus/person397_virus_790.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0059,0.994
+data/raw/COVID_IEEE/virus/person463_virus_952.jpeg,Viral Pneumonia,Viral Pneumonia,0.0016,0.0058,0.9926
+data/raw/COVID_IEEE/virus/person1247_virus_2115.jpeg,Viral Pneumonia,Viral Pneumonia,0.0015,0.2001,0.7984
+data/raw/COVID_IEEE/covid/covid1900145.png,COVID-19,COVID-19,0.9944,0.0006,0.005
+data/raw/COVID_IEEE/covid/88de9d8c39e946abd495b37cd07d89e5-6531-0.jpg,COVID-19,COVID-19,0.9998,0.0,0.0002
+data/raw/COVID_IEEE/virus/person1343_virus_2317.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0068,0.9932
+data/raw/COVID_IEEE/virus/person962_virus_1635.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0,1.0
+data/raw/COVID_IEEE/virus/person563_virus_1103.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0171,0.9828
+data/raw/COVID_IEEE/normal/IM-0525-0001-0002.jpeg,Normal,Normal,0.0,0.9464,0.0535
+data/raw/COVID_IEEE/virus/person1345_virus_2321.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0013,0.9987
+data/raw/COVID_IEEE/covid/case8_xray_1.jpeg,COVID-19,COVID-19,0.9985,0.0015,0.0
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0971-0001-0001.jpeg,Normal,Normal,0.0006,0.9552,0.0443
+data/raw/COVID_IEEE/virus/person1344_virus_2320.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,1e-04,0.9999
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0988-0001.jpeg,Normal,Normal,1e-04,0.999,0.0009
+data/raw/COVID_IEEE/virus/person422_virus_867.jpeg,Viral Pneumonia,Viral Pneumonia,0.1133,0.0779,0.8089
+data/raw/COVID_IEEE/covid/covid1900240.png,COVID-19,COVID-19,0.9366,0.0282,0.0352
+data/raw/COVID_IEEE/normal/IM-0413-0001.jpeg,Normal,Normal,1e-04,0.9883,0.0116
+data/raw/COVID_IEEE/normal/IM-0440-0001.jpeg,Normal,Normal,0.0,0.9607,0.0393
+data/raw/COVID_IEEE/normal/IM-0494-0001.jpeg,Normal,Normal,0.0003,0.8486,0.1511
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0700-0001.jpeg,Normal,Normal,0.0003,0.9789,0.0208
+data/raw/COVID_IEEE/virus/person1342_virus_2315.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0009,0.9991
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0693-0001.jpeg,Normal,Normal,0.0086,0.9665,0.0248
+data/raw/COVID_IEEE/normal/IM-0473-0001.jpeg,Normal,Normal,1e-04,0.9792,0.0207
+data/raw/COVID_IEEE/virus/person584_virus_1128.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0004,0.9996
+data/raw/COVID_IEEE/covid/2966893D-5DDF-4B68-9E2B-4979D5956C8E.jpeg,COVID-19,COVID-19,0.9966,0.0026,0.0008
+data/raw/COVID_IEEE/covid/ryct.2020200034.fig5-day4.jpeg,COVID-19,COVID-19,0.9994,0.0006,0.0
+data/raw/COVID_IEEE/virus/person730_virus_1351.jpeg,Viral Pneumonia,Normal,0.0026,0.6755,0.3219
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0765-0001.jpeg,Normal,Viral Pneumonia,0.0004,0.4106,0.589
+data/raw/COVID_IEEE/normal/IM-0497-0001-0002.jpeg,Normal,Normal,1e-04,0.9946,0.0053
+data/raw/COVID_IEEE/virus/person1266_virus_2158.jpeg,Viral Pneumonia,Viral Pneumonia,0.0008,0.0007,0.9985
+data/raw/COVID_IEEE/normal/IM-0075-0001.jpeg,Normal,Normal,0.001,0.9234,0.0756
+data/raw/COVID_IEEE/covid/covid1900347.png,COVID-19,COVID-19,0.8098,0.1642,0.026
+data/raw/COVID_IEEE/normal/IM-0439-0001-0001.jpeg,Normal,Normal,0.0,0.9963,0.0037
+data/raw/COVID_IEEE/virus/person461_virus_950.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9997
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0832-0001-0002.jpeg,Normal,Normal,0.0002,0.9693,0.0305
+data/raw/COVID_IEEE/covid/covid1900215.png,COVID-19,COVID-19,0.9936,0.0063,1e-04
+data/raw/COVID_IEEE/covid/covid1900269.png,COVID-19,COVID-19,0.9798,0.0017,0.0184
+data/raw/COVID_IEEE/virus/person488_virus_992.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0014,0.9985
+data/raw/COVID_IEEE/virus/person101_virus_187.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.001,0.9989
+data/raw/COVID_IEEE/normal/IM-0111-0001.jpeg,Normal,Normal,1e-04,0.9217,0.0782
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0395-0001-0002.jpeg,Normal,Normal,0.0008,0.8158,0.1835
+data/raw/COVID_IEEE/virus/person964_virus_1637.jpeg,Viral Pneumonia,Viral Pneumonia,0.0032,0.0267,0.9701
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0819-0001.jpeg,Normal,Normal,0.0,0.9861,0.0138
+data/raw/COVID_IEEE/virus/person485_virus_988.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0023,0.9976
+data/raw/COVID_IEEE/virus/person684_virus_1275.jpeg,Viral Pneumonia,Viral Pneumonia,0.0014,0.0008,0.9978
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0671-0001.jpeg,Normal,Normal,0.0145,0.6911,0.2944
+data/raw/COVID_IEEE/virus/person1295_virus_2223.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0,1.0
+data/raw/COVID_IEEE/virus/person736_virus_1358.jpeg,Viral Pneumonia,Viral Pneumonia,0.0013,0.023,0.9757
+data/raw/COVID_IEEE/normal/IM-0093-0001.jpeg,Normal,Normal,1e-04,0.8252,0.1747
+data/raw/COVID_IEEE/virus/person386_virus_771.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9997
+data/raw/COVID_IEEE/virus/person115_virus_218.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0004,0.9996
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0521-0001.jpeg,Normal,Normal,0.0,0.9984,0.0016
+data/raw/COVID_IEEE/virus/person502_virus_1012.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.4817,0.5181
+data/raw/COVID_IEEE/normal/IM-0168-0001.jpeg,Normal,Normal,0.0006,0.9727,0.0267
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0822-0001.jpeg,Normal,Normal,0.0,0.9962,0.0038
+data/raw/COVID_IEEE/normal/IM-0408-0001.jpeg,Normal,Normal,0.0002,0.9809,0.0189
+data/raw/COVID_IEEE/virus/person434_virus_883.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.0046,0.9952
+data/raw/COVID_IEEE/virus/person1394_virus_2397.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,1e-04,0.9999
+data/raw/COVID_IEEE/virus/person22_virus_54.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0014,0.9986
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0838-0001.jpeg,Normal,Normal,0.0002,0.9982,0.0016
+data/raw/COVID_IEEE/normal/IM-0509-0001-0002.jpeg,Normal,Normal,0.0006,0.8846,0.1148
+data/raw/COVID_IEEE/virus/person1213_virus_2058.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.0467,0.9531
+data/raw/COVID_IEEE/normal/IM-0127-0001.jpeg,Normal,Normal,0.0007,0.8062,0.1931
+data/raw/COVID_IEEE/normal/IM-0403-0001.jpeg,Normal,Normal,0.0003,0.9295,0.0703
+data/raw/COVID_IEEE/covid/covid1900614.png,COVID-19,Viral Pneumonia,0.2744,0.0994,0.6262
+data/raw/COVID_IEEE/virus/person3_virus_15.jpeg,Viral Pneumonia,Viral Pneumonia,0.0007,0.028,0.9712
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0522-0001.jpeg,Normal,Normal,0.0003,0.9565,0.0432
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0552-0001.jpeg,Normal,Normal,1e-04,0.8416,0.1583
+data/raw/COVID_IEEE/virus/person761_virus_1389.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,1e-04,0.9999
+data/raw/COVID_IEEE/normal/IM-0191-0001.jpeg,Normal,Normal,0.0005,0.984,0.0155
+data/raw/COVID_IEEE/virus/person419_virus_859.jpeg,Viral Pneumonia,COVID-19,0.6033,0.0019,0.3948
+data/raw/COVID_IEEE/covid/covid1900549.png,COVID-19,Viral Pneumonia,0.0045,0.398,0.5975
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0859-0001.jpeg,Normal,Normal,1e-04,0.9969,0.003
+data/raw/COVID_IEEE/virus/person496_virus_1003.jpeg,Viral Pneumonia,Viral Pneumonia,0.0011,0.4347,0.5642
+data/raw/COVID_IEEE/virus/person583_virus_1127.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9997
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0416-0001.jpeg,Normal,Normal,0.0002,0.9583,0.0415
+data/raw/COVID_IEEE/normal/IM-0510-0001.jpeg,Normal,Normal,0.0004,0.9282,0.0714
+data/raw/COVID_IEEE/covid/covid1900523.png,COVID-19,COVID-19,0.9997,0.0002,1e-04
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0555-0001-0002.jpeg,Normal,Normal,0.0029,0.9659,0.0312
+data/raw/COVID_IEEE/virus/person723_virus_1342.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.0676,0.9322
+data/raw/COVID_IEEE/covid/CASE30_XRAY_1.jpg,COVID-19,COVID-19,0.9645,0.0064,0.0291
+data/raw/COVID_IEEE/covid/covid1900533.png,COVID-19,COVID-19,0.9999,1e-04,0.0
+data/raw/COVID_IEEE/covid/covid-19-pneumonia-bilateral.jpg,COVID-19,COVID-19,0.7692,0.0008,0.23
+data/raw/COVID_IEEE/normal/IM-0207-0001.jpeg,Normal,Normal,0.0002,0.9764,0.0234
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0790-0001.jpeg,Normal,Normal,0.0027,0.8705,0.1268
+data/raw/COVID_IEEE/normal/IM-0425-0001.jpeg,Normal,Normal,1e-04,0.9677,0.0322
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0587-0001-0001.jpeg,Normal,Normal,0.4611,0.4613,0.0776
+data/raw/COVID_IEEE/covid/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-000-fig1a.png,COVID-19,COVID-19,1.0,0.0,0.0
+data/raw/COVID_IEEE/virus/person967_virus_1640.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0003,0.9996
+data/raw/COVID_IEEE/normal/IM-0185-0001.jpeg,Normal,Normal,0.0004,0.8832,0.1164
+data/raw/COVID_IEEE/covid/covid190043.png,COVID-19,COVID-19,0.9997,0.0003,1e-04
+data/raw/COVID_IEEE/virus/person566_virus_1106.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0004,0.9996
+data/raw/COVID_IEEE/virus/person111_virus_209.jpeg,Viral Pneumonia,Viral Pneumonia,0.001,0.0165,0.9825
+data/raw/COVID_IEEE/virus/person1344_virus_2319.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0016,0.9983
+data/raw/COVID_IEEE/covid/CASE21_XRAY_1.jpg,COVID-19,COVID-19,1.0,0.0,0.0
+data/raw/COVID_IEEE/covid/covid1900696.png,COVID-19,COVID-19,1.0,0.0,0.0
+data/raw/COVID_IEEE/covid/covid1900558.png,COVID-19,COVID-19,1.0,0.0,0.0
+data/raw/COVID_IEEE/virus/person442_virus_905.jpeg,Viral Pneumonia,Viral Pneumonia,0.0002,0.007,0.9928
+data/raw/COVID_IEEE/covid/radiol.2020200490.fig3.jpeg,COVID-19,COVID-19,0.8011,0.1984,0.0005
+data/raw/COVID_IEEE/covid/E63574A7-4188-4C8D-8D17-9D67A18A1AFA.jpeg,COVID-19,COVID-19,0.9953,0.0024,0.0023
+data/raw/COVID_IEEE/covid/covid1900654.png,COVID-19,COVID-19,0.9984,0.0012,0.0004
+data/raw/COVID_IEEE/covid/covid1900547.png,COVID-19,COVID-19,0.9896,0.0008,0.0096
+data/raw/COVID_IEEE/normal/NORMAL2-IM-0559-0001.jpeg,Normal,Normal,0.0085,0.9797,0.0118
+data/raw/COVID_IEEE/covid/covid1900404.png,COVID-19,COVID-19,0.9933,0.0066,1e-04
+data/raw/COVID_IEEE/virus/person498_virus_1007.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0004,0.9996
+data/raw/COVID_IEEE/normal/IM-0389-0001.jpeg,Normal,Normal,0.0015,0.788,0.2105
+data/raw/COVID_IEEE/covid/covid1900299.png,COVID-19,COVID-19,0.9895,0.001,0.0095
+data/raw/COVID_IEEE/normal/IM-0374-0001.jpeg,Normal,Normal,0.0,0.9965,0.0035
+data/raw/COVID_IEEE/normal/IM-0069-0001.jpeg,Normal,Normal,0.0,0.9296,0.0704
+data/raw/COVID_IEEE/covid/covid1900623.png,COVID-19,COVID-19,0.9922,1e-04,0.0077
+data/raw/COVID_IEEE/virus/person1180_virus_2014.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,1e-04,0.9999
+data/raw/COVID_IEEE/virus/person1267_virus_2160.jpeg,Viral Pneumonia,Viral Pneumonia,1e-04,0.0035,0.9964
+data/raw/COVID_IEEE/virus/person1180_virus_2011.jpeg,Viral Pneumonia,Viral Pneumonia,0.0,0.0025,0.9975

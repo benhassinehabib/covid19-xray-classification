@@ -1,0 +1,46 @@
+{
+  "accuracy": 0.9416,
+  "macro_f1": 0.9413,
+  "per_class": {
+    "COVID-19": {
+      "precision": 0.9828,
+      "recall": 0.9048,
+      "f1": 0.9421,
+      "support": 63
+    },
+    "Normal": {
+      "precision": 0.9604,
+      "recall": 0.9604,
+      "f1": 0.9604,
+      "support": 101
+    },
+    "Viral Pneumonia": {
+      "precision": 0.898,
+      "recall": 0.9462,
+      "f1": 0.9215,
+      "support": 93
+    }
+  },
+  "test_images": 257,
+  "epochs_trained": 30,
+  "best_val_accuracy": 0.9105,
+  "image_size": 192,
+  "splits": {
+    "train": {
+      "COVID-19": 295,
+      "Normal": 466,
+      "Viral Pneumonia": 433
+    },
+    "validation": {
+      "COVID-19": 63,
+      "Normal": 101,
+      "Viral Pneumonia": 93
+    },
+    "test": {
+      "COVID-19": 63,
+      "Normal": 101,
+      "Viral Pneumonia": 93
+    }
+  },
+  "trained_on": "2026-12-01"
+}

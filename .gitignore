@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv*/
+venv/
+
+# Dataset (downloaded with src/download_data.py, not stored in Git)
+data/raw/*
+!data/raw/.gitkeep
+
+# Secrets
+kaggle.json
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
